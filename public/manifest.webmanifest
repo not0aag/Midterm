@@ -1,0 +1,17 @@
+{
+  "name": "Midterm Study Hub",
+  "short_name": "Study Hub",
+  "description": "Spaced-repetition flashcards, quizzes, exam planning, and progress analytics.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f1e8",
+  "theme_color": "#9a4318",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
